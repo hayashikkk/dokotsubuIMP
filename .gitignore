@@ -1,0 +1,17 @@
+# Eclipse IDE #
+.settings/
+.classpath
+.project
+
+# Build output #
+build/
+target/
+*.class
+
+# Application data files #
+mutters.txt
+users.txt
+
+# OS generated files #
+.DS_Store
+Thumbs.db
